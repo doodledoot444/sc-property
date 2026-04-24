@@ -4,7 +4,7 @@ export const properties: Property[] = [
   {
     id: "p1",
     name: "Aurora Cliff Villa",
-    image: "/properties/pic1.jpg",
+    image: "/properties/gallery/pic1.jpg",
     location: "Batanes, Philippines",
     description:
       "A private cliffside villa with panoramic sea views, sunrise decks, and curated local experiences.",
@@ -18,7 +18,7 @@ export const properties: Property[] = [
   {
     id: "p2",
     name: "Harbor Light Loft",
-    image: "/properties/pic2.jpg",
+    image: "/properties/gallery/pic2.jpg",
     location: "Cebu City, Philippines",
     description:
       "Modern waterfront loft with floor-to-ceiling glass, curated interiors, and easy marina access.",
@@ -32,7 +32,7 @@ export const properties: Property[] = [
   {
     id: "p3",
     name: "Palm Haven Retreat",
-    image: "/properties/pic3.jpg",
+    image: "/properties/gallery/pic3.jpg",
     location: "Siargao, Philippines",
     description:
       "Tropical staycation retreat designed for calm mornings, poolside afternoons, and stargazing nights.",
@@ -46,7 +46,7 @@ export const properties: Property[] = [
   {
     id: "p4",
     name: "Cloudline Cabin",
-    image: "/properties/pic4.jpg",
+    image: "/properties/gallery/pic4.jpg",
     location: "Tagaytay, Philippines",
     description:
       "An elevated cabin with pine accents, misty mountain atmosphere, and a cozy fireplace lounge.",
@@ -60,7 +60,7 @@ export const properties: Property[] = [
   {
     id: "p5",
     name: "Sapphire Bay Residence",
-    image: "/properties/pic5.jpg",
+    image: "/properties/gallery/pic5.jpg",
     location: "Palawan, Philippines",
     description:
       "A polished seaside residence with premium finishes and direct access to quiet beaches.",
@@ -74,7 +74,7 @@ export const properties: Property[] = [
   {
     id: "p6",
     name: "Crescent Urban Suite",
-    image: "/properties/pic6.jpg",
+    image: "/properties/gallery/pic6.jpg",
     location: "Makati, Philippines",
     description:
       "A business-ready suite with quiet work nooks, skyline views, and quick city access.",
@@ -88,7 +88,7 @@ export const properties: Property[] = [
   {
     id: "p7",
     name: "Sunset Grove Bungalow",
-    image: "/properties/pic7.jpg",
+    image: "/properties/gallery/pic7.jpg",
     location: "Davao, Philippines",
     description:
       "Warm-toned bungalow surrounded by native greenery, ideal for family staycations.",
@@ -102,7 +102,7 @@ export const properties: Property[] = [
   {
     id: "p8",
     name: "Marina Pearl Penthouse",
-    image: "/properties/pic8.jpg",
+    image: "/properties/gallery/pic8.jpg",
     location: "Iloilo, Philippines",
     description:
       "Premium penthouse stay with private dining terrace and smooth indoor-outdoor living.",
@@ -116,7 +116,7 @@ export const properties: Property[] = [
   {
     id: "p9",
     name: "Lumen Courtyard Home",
-    image: "/properties/pic9.jpg",
+    image: "/properties/gallery/pic9.jpg",
     location: "Baguio, Philippines",
     description:
       "A light-filled home centered around an open courtyard with layered indoor comfort.",
@@ -130,7 +130,7 @@ export const properties: Property[] = [
   {
     id: "p10",
     name: "Tidepoint Executive Flat",
-    image: "/properties/picc10.jpg",
+    image: "/properties/gallery/pic10.jpg",
     location: "Subic, Philippines",
     description:
       "Clean and contemporary executive flat close to leisure spots, dining, and harbor activities.",
